@@ -1,0 +1,151 @@
+
+ :root {
+  --title-color: #4895ef;
+}
+ body {
+ 
+  font-family: "Poppins", sans-serif;
+  background-color: #f0f0f0;
+}
+ nav {
+  background-color: rgb(77, 70, 70);
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  margin: 10px;
+  color: var(--title-color);
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0,3s;
+}
+
+nav a:hover {
+  color: #8bb2e0;
+}
+
+
+h1 {
+  text-align: center;
+  color: var(--title-color);
+  margin: 30px 0;
+  font-size: 40px;
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 250px;
+  height: 4px;
+  background-color: var(--title-color);
+  margin: 10px auto 0;
+  
+}
+
+.Contenu {
+  display: flex;                 
+  justify-content: space-between;
+  align-items: flex-start;
+  width: 90%;
+  margin: 50px auto;           
+}
+
+
+
+.left {
+  flex: 1;
+  text-align: left;
+  padding: 20px;
+  border-left: 5px solid ;
+  background: #ffffff;
+  
+}
+
+
+.left h2 {
+  margin-bottom: 15px;
+   color: var(--title-color);
+
+}
+
+.Contenu p {
+  line-height: 1.6;
+  color: rgba(83, 80, 80, 0.852);
+  font-size: 17px;
+}
+
+
+.right {
+  flex: 1;
+  text-align: right;
+}
+
+.right img {
+  width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.4s ease;
+}
+
+
+
+
+
+.Projects {
+  background-color: #f0f0f0;
+  padding: 4rem 2rem;
+  text-align: center;
+  margin-top: 80px;
+}
+
+.Projects h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.project-item {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 300px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: left;
+}
+
+.project-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.project-item img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.project-item h3 {
+  margin-bottom: 15px;
+   color: var(--title-color);
+
+}
+
+
+
+.project-item p {
+  line-height: 1.6;
+  color: rgba(83, 80, 80, 0.852);
+  font-size: 17px;
+}
+
+
